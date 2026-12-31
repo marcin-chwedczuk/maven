@@ -15,12 +15,10 @@ Checksum files (`.md5`, `.sha1`) sit next to each file.
 
 ## Using it
 
-Replace `USER` and `REPO` with the GitHub owner and repository name.
-
 | Hosting | URL |
 | --- | --- |
-| GitHub Pages | `https://USER.github.io/REPO/` |
-| Plain repo | `https://raw.githubusercontent.com/USER/REPO/main/` |
+| GitHub Pages | `https://marcin-chwedczuk.github.io/maven/` |
+| Plain repo | `https://raw.githubusercontent.com/marcin-chwedczuk/maven/main/` |
 
 For GitHub Pages, first enable it under Settings > Pages: deploy from a
 branch, `main`, `/ (root)`.
@@ -31,7 +29,7 @@ Maven:
 <repositories>
   <repository>
     <id>my-repo</id>
-    <url>https://USER.github.io/REPO/</url>
+    <url>https://marcin-chwedczuk.github.io/maven/</url>
     <snapshots><enabled>false</enabled></snapshots>
   </repository>
 </repositories>
@@ -42,7 +40,7 @@ Gradle (Kotlin DSL):
 ```kotlin
 repositories {
     mavenCentral()
-    maven("https://USER.github.io/REPO/")
+    maven("https://marcin-chwedczuk.github.io/maven/")
 }
 ```
 
