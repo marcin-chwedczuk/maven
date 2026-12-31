@@ -1,0 +1,4 @@
+.DS_Store
+
+# Releases only: snapshots would bloat the Git history.
+*-SNAPSHOT/

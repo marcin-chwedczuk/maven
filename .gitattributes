@@ -1,0 +1,2 @@
+# Never convert line endings: it would invalidate the published checksums.
+* -text
